@@ -4,9 +4,9 @@ This directory contains hands-on laboratory exercises conducted during **CP35330
 
 ## Index
 
-| Lab # | Topic | Date | Status | Folder |
-| :---: | :--- | :---: | :---: | :--- |
-| Lab 01 | `[Lab 01 Title]` | `YYYY-MM-DD` | Pending | [`lab-01/`](./lab-01/README.md) |
+| Lab # | Topic | Folder |
+| :---: | :--- | :--- |
+| Lab 01 | `[Lab 01 Title]` | [`lab-01/`](./lab-01/README.md) |
 
 ## Folder Convention
 

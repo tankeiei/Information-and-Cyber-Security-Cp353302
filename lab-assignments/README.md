@@ -4,9 +4,9 @@ This directory contains graded **Lab Assignments** submitted for **CP353302: Inf
 
 ## Index
 
-| Assignment # | Topic | Due Date | Status | Folder |
-| :---: | :--- | :---: | :---: | :--- |
-| Assignment 01 | `[Assignment 01 Title]` | `YYYY-MM-DD` | Pending | [`assignment-01/`](./assignment-01/README.md) |
+| Assignment # | Topic | Folder |
+| :---: | :--- | :--- |
+| Assignment 01 | `[Assignment 01 Title]` | [`assignment-01/`](./assignment-01/README.md) |
 
 ## Folder Convention
 

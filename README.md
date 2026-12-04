@@ -2,7 +2,6 @@
 
 ![Course](https://img.shields.io/badge/Course-CP353302%20Information%20and%20Cyber%20Security-0A66C2?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-English-2EA44F?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=flat-square)
 
 Welcome to my **Information and Cyber Security (CP353302)** coursework repository. This repository organizes all **Labs / Practical Exercises** and **Lab Assignments** submitted for evaluation.
 
@@ -63,15 +62,15 @@ This portfolio documents hands-on exercises, lab reports, and lab assignments co
 
 ### 1. Labs / Practical Exercises ([`labs/`](./labs/README.md))
 
-| Lab # | Title / Topic | Date | Status | Link |
-| :---: | :--- | :---: | :---: | :--- |
-| Lab 01 | `[Lab 01 Title]` | `YYYY-MM-DD` | Pending | [`labs/lab-01`](./labs/lab-01/README.md) |
+| Lab # | Title / Topic | Link |
+| :---: | :--- | :--- |
+| Lab 01 | `[Lab 01 Title]` | [`labs/lab-01`](./labs/lab-01/README.md) |
 
 ### 2. Lab Assignments ([`lab-assignments/`](./lab-assignments/README.md))
 
-| Assignment # | Title / Topic | Due Date | Status | Link |
-| :---: | :--- | :---: | :---: | :--- |
-| Assignment 01 | `[Assignment 01 Title]` | `YYYY-MM-DD` | Pending | [`lab-assignments/assignment-01`](./lab-assignments/assignment-01/README.md) |
+| Assignment # | Title / Topic | Link |
+| :---: | :--- | :--- |
+| Assignment 01 | `[Assignment 01 Title]` | [`lab-assignments/assignment-01`](./lab-assignments/assignment-01/README.md) |
 
 ---
 
